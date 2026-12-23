@@ -6,29 +6,41 @@ nav: true
 nav_order: 3
 ---
 
-<h2 class="category">Preprints</h2>
+<div class="projects">
 
-### Probing beyond-Kerr spacetimes with gravitational waves from extreme mass-ratio inspirals
+  <h2 class="category">Preprints</h2>
 
-Shammi Tahura, Asad Mahdi, and Kent Yagi  
-[arXiv:2612.19587](https://arxiv.org/abs/2612.19587) (2026)
+  <h3>Probing beyond-Kerr spacetimes with gravitational waves from extreme mass-ratio inspirals</h3>
 
-### The φ⁴ model with anisotropic quenched disorder
+  <p>
+    Shammi Tahura, Asad Mahdi, and Kent Yagi<br>
+    <a href="https://arxiv.org/abs/2612.19587">arXiv:2612.19587</a> (2026)
+  </p>
 
-Asad Mahdi and Dhrubaditya Mitra  
-[arXiv:2612.18846](https://arxiv.org/abs/2612.18846) (2026)
+  <h3>The φ⁴ model with anisotropic quenched disorder</h3>
 
-<h2 class="category">Theses and Research Reports</h2>
+  <p>
+    Asad Mahdi and Dhrubaditya Mitra<br>
+    <a href="https://arxiv.org/abs/2612.18846">arXiv:2612.18846</a> (2026)
+  </p>
 
-### M2 Research Report
+  <h2 class="category">Theses and Research Reports</h2>
 
-Merger-ringdown systematics in LISA tests of general relativity  
-L2IT, 2026  
-Supervisors: Sylvain Marsat and Manuel Piarulli  
-[Internship report](https://drive.google.com/file/d/1xdUxaynzWIGWOEWszHEYRcXaMAwDFm3v/view) (2026)
+  <h3>M2 Research Report</h3>
 
-### Complexity of Scalar Curvature Perturbation
+  <p>
+    Merger-ringdown systematics in LISA tests of general relativity<br>
+    L2IT, 2026<br>
+    Supervisors: Sylvain Marsat and Manuel Piarulli<br>
+    <a href="https://drive.google.com/file/d/1xdUxaynzWIGWOEWszHEYRcXaMAwDFm3v/view">Internship report</a> (2026)
+  </p>
 
-M.S. thesis, University of Dhaka, 2024  
-Supervisor: Professor Tibra Ali  
-[Thesis report](https://drive.google.com/file/d/1wTRjZl6pP_HHo3DbtFHdXkrikcq6qNtL/view) (2024)
+  <h3>Complexity of Scalar Curvature Perturbation</h3>
+
+  <p>
+    M.S. thesis, University of Dhaka, 2024<br>
+    Supervisor: Professor Tibra Ali<br>
+    <a href="https://drive.google.com/file/d/1wTRjZl6pP_HHo3DbtFHdXkrikcq6qNtL/view">Thesis report</a> (2024)
+  </p>
+
+</div>
