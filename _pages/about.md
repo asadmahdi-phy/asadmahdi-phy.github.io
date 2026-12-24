@@ -3,7 +3,6 @@ layout: about
 title: About
 permalink: /
 subtitle: >-
-  <span class="mahdi-location">Marseille, France</span>
   <em class="mahdi-quote">“When fishermen cannot go to sea, they repair nets.”</em>
 
 profile:
@@ -61,10 +60,10 @@ selected_papers: false
 }
 </style>
 
-I am a physicist caught between two infinities, the infinitesimally small world of quantum fields and the unimaginably large scales of the relativistic universe. Somewhere in between, I occasionally encounter a black hole.
+I am a physicist caught between two infinities, the infinitesimally small world of quantum fields and the unimaginably large scales of the relativistic universe. Somewhere in between, I occasionally encounter black holes.
 
 My research interests span **general relativity**, **gravitational waves**, **theoretical cosmology**, and **statistical field theory**. More specifically, I am interested in tests of gravity, black hole and cosmological perturbation theory, and renormalization group methods. I am particularly keen on exploring the potential of next-generation gravitational-wave observatories for fundamental physics, as well as the use of gravitational lensing and standard sirens as cosmological probes.
 
-Originally from Bangladesh, I studied physics at the University of Dhaka before moving to France for advanced studies in fundamental physics, first in Paris and now in Marseille. Along the way, I have developed a fondness for analytical calculations, numerical experiments, and the occasional disagreement between the two.
+Originally from Bangladesh, I studied physics at the University of Dhaka before moving to France for advanced studies in fundamental physics. Along the way, I have developed a fondness for analytical calculations, observations, and the occasional disagreement between the two.
 
 Beyond research, I enjoy travelling, teaching mathematics and physics, and calling a spade a spade, unless a more general, coordinate-independent definition is required.
