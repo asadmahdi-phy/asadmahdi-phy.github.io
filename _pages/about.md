@@ -1,30 +1,70 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: “When fishermen cannot go to sea, they repair nets.”
+subtitle: >-
+  <span class="mahdi-location">Marseille, France</span>
+  <em class="mahdi-quote">“When fishermen cannot go to sea, they repair nets.”</em>
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  # address: >
-    # <p>555 your office number</p>
-    # <p>123 your address street</p>
-    # <p>Your City, State 12345</p>
+  image_circular: false
 
-# news: true  # includes a list of news items
-# latest_posts: true  # includes a list of the newest posts
-# selected_papers: true # includes a list of papers marked as "selected={true}"
-# social: true  # includes social icons at the bottom of the page
+social: false
+news: false
+latest_posts: false
+selected_papers: false
 ---
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<style>
+.mahdi-location, .mahdi-quote {
+  display: block;
+  color: var(--global-text-color-light, #626262);
+}
 
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+.mahdi-location {
+  font-size: 1.05rem;
+  margin-top: 0.3rem;
+}
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.-->
+.mahdi-quote {
+  margin: 0.85rem 0 1.4rem;
+  font: italic 1.2rem/1.5 Georgia, serif;
+}
 
-An aspiring researcher of two infinities - from the smallest building blocks as quantum fields to the largest scales of the relativistic universe. After completing my foundational training in Bangladesh, I moved to France to pursue advanced studies, aiming to build a career in theoretical, numerical, and computational physics.
+.post article p {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
 
-Beyond research, I love traveling, teaching maths and physics, and calling a spade a spade.
+.post .profile img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.55rem;
+}
+
+@media (min-width: 768px) {
+  .post .profile {
+    width: 36%;
+    margin: 0 0 1rem 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .post .profile {
+    float: none !important;
+    width: min(100%, 19rem);
+    margin: 0 auto 1.5rem;
+  }
+}
+</style>
+
+I am a physicist caught between two infinities, the infinitesimally small world of quantum fields and the unimaginably large scales of the relativistic universe. Somewhere in between, I occasionally encounter a black hole.
+
+My research interests span **general relativity**, **gravitational waves**, **theoretical cosmology**, and **statistical field theory**. More specifically, I am interested in tests of gravity, black hole and cosmological perturbation theory, and renormalization group methods. I am particularly keen on exploring the potential of next-generation gravitational-wave observatories for fundamental physics, as well as the use of gravitational lensing and standard sirens as cosmological probes.
+
+Originally from Bangladesh, I studied physics at the University of Dhaka before moving to France for advanced studies in fundamental physics, first in Paris and now in Marseille. Along the way, I have developed a fondness for analytical calculations, numerical experiments, and the occasional disagreement between the two.
+
+Beyond research, I enjoy travelling, teaching mathematics and physics, and calling a spade a spade, unless a more general, coordinate-independent definition is required.
