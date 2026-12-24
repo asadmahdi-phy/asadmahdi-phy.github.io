@@ -1,6 +1,6 @@
 ---
 layout: page
-title: coursework
+title: Coursework
 permalink: /coursework/
 description: Schools, workshops, and supplementary coursework in theoretical physics, gravitational waves, quantum information, quantum computing, machine learning, and scientific programming.
 nav: true
