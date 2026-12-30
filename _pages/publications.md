@@ -26,11 +26,10 @@ nav_order: 3
 
   <h2 class="category">Theses and Research Reports</h2>
 
-  <h3>M2 Research Report</h3>
+  <h3>How Beyond-GR Merger-Ringdown Deviations Bias Parameterized Inspiral Tests of Gravity</h3>
 
   <p>
-    Merger-ringdown systematics in LISA tests of general relativity<br>
-    L2IT, 2026<br>
+    Master's 2 Internship, L2IT, CNRS, 2026<br>
     Supervisors: Sylvain Marsat and Manuel Piarulli<br>
     <a href="https://drive.google.com/file/d/1xdUxaynzWIGWOEWszHEYRcXaMAwDFm3v/view">Internship report</a> (2026)
   </p>
