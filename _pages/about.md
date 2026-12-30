@@ -29,7 +29,7 @@ selected_papers: false
 
 .mahdi-quote {
   margin: 0.85rem 0 1.4rem;
-  font: italic 1.2rem/1.5 Georgia, serif;
+  font: italic 1.1rem/1.5 Georgia, serif;
 }
 
 .post article p {
