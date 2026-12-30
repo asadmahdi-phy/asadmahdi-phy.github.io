@@ -1241,6 +1241,48 @@ nav_order: 5
   </div>
 
 
+  <!-- SHAMMI TAHURA -->
+
+<div class="cv-simple-entry">
+
+  <h3>
+    Dr. Shammi Tahura
+  </h3>
+
+  <p>
+    Postdoctoral Researcher<br>
+    University of North Carolina at Chapel Hill<br>
+    Research collaborator
+  </p>
+
+  <a href="mailto:stahura@unc.edu">
+    stahura@unc.edu
+  </a>
+
+</div>
+
+
+<!-- MANUEL PIARULLI -->
+
+<div class="cv-simple-entry">
+
+  <h3>
+    Dr. Manuel Piarulli
+  </h3>
+
+  <p>
+    Postdoctoral Researcher<br>
+    INFN and Sapienza University of Rome<br>
+    M2 internship co-supervisor
+  </p>
+
+  <a href="mailto:manuel.piarulli@l2it.in2p3.fr">
+    manuel.piarulli@l2it.in2p3.fr
+  </a>
+
+</div>
+
+
   <!-- IRENA NIKOLIC -->
 
   <div class="cv-simple-entry">
